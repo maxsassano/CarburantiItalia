@@ -3,7 +3,7 @@
 App Android per consultare in tempo reale i **prezzi dei carburanti** in Italia.
 
 <p align="center">
-  <img src="Screen/CarburantiItalia-banner.png" alt="IlluminaGIS" width="100%">
+  <img src="Screen/CarburantiItalia-banner.png" alt="Carburanti Italia" width="100%">
 </p>
 
 
